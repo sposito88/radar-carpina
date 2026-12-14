@@ -1,11 +1,12 @@
 name: Coletar e publicar
 
+# O site oficial roda no Easypanel (Dockerfile), que coleta sozinho todo dia.
+# Este robô do GitHub Pages fica só no modo manual, como alternativa gratuita.
+# Para ligar todo dia, descomente o schedule.
 on:
-  schedule:
-    - cron: "30 6 * * *" # 03h30 em Carpina (UTC-3)
   workflow_dispatch:
-  push:
-    branches: [main]
+  # schedule:
+  #   - cron: "30 6 * * *" # 03h30 em Carpina (UTC-3)
 
 permissions:
   contents: read

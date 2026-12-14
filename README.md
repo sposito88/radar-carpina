@@ -36,6 +36,19 @@ python3 coleta/processar.py
 cd web && npm install && npm run dev
 ```
 
+## Publicar no Easypanel
+
+O `Dockerfile` monta o site e serve com Caddy na porta 80. Dentro do container, um laço roda a coleta
+todo dia às 03h30 (horário de Recife, `HORA_COLETA`) e só troca os dados se tudo vier completo e
+conferido. O site sobe na hora com os dados que vieram na imagem e faz uma primeira atualização 1 minuto
+depois.
+
+No Easypanel: crie um App, em Source escolha este repositório do GitHub (branch `main`, build por
+Dockerfile), em Domains aponte o domínio para a porta 80. Opcional: um volume em `/data` guarda os dados
+brutos da última coleta entre reinícios.
+
+Alternativa gratuita: o workflow `.github/workflows/radar.yml` publica no GitHub Pages (hoje só manual).
+
 ## Cuidados
 
 - Só dado oficial; a mesma regra para todos os vereadores.

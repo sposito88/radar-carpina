@@ -9,6 +9,7 @@ Regras de classificação: ver REGRAS abaixo e a página "Como funciona" do site
 from __future__ import annotations
 
 import json
+import os
 import re
 import sys
 import unicodedata
@@ -17,8 +18,8 @@ from datetime import date
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
-BRUTO = RAIZ / "dados" / "bruto"
-SAIDA = RAIZ / "web" / "public" / "dados"
+BRUTO = Path(os.environ.get("RADAR_BRUTO", RAIZ / "dados" / "bruto"))
+SAIDA = Path(os.environ.get("RADAR_SAIDA", RAIZ / "web" / "public" / "dados"))
 SAPL = "https://sapl.carpina.pe.leg.br"
 LEGISLATURA_ATUAL = 2  # 24ª (2025-2028)
 
@@ -451,7 +452,7 @@ def main() -> int:
     escreve("radar.json", radar)
     escreve("propostas.json", propostas)
     escreve("votacoes.json", votacoes)
-    (RAIZ / "dados" / "conferencia.json").write_text(json.dumps(conferencia, ensure_ascii=False, indent=1), encoding="utf-8")
+    (BRUTO.parent / "conferencia.json").write_text(json.dumps(conferencia, ensure_ascii=False, indent=1), encoding="utf-8")
 
     print(f"vereadores {len(vereadores)} · propostas {len(propostas)} · votações {len(votacoes)} · repetidos {len(repetidos)}")
     print("grupos:", Counter(p["grupo"] for p in propostas))

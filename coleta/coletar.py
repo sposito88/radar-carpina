@@ -9,6 +9,7 @@ Uso: python coleta/coletar.py
 from __future__ import annotations
 
 import json
+import os
 import sys
 import time
 import urllib.request
@@ -18,7 +19,7 @@ BASE = "https://sapl.carpina.pe.leg.br/api"
 UA = "radar-carpina/1.0 (projeto civico sem fins lucrativos; coleta 1 req/s)"
 PAUSA = 0.6
 RAIZ = Path(__file__).resolve().parent.parent
-DESTINO = RAIZ / "dados" / "bruto"
+DESTINO = Path(os.environ.get("RADAR_BRUTO", RAIZ / "dados" / "bruto"))
 
 RECURSOS = [
     "parlamentares/parlamentar",
@@ -86,7 +87,7 @@ def coletar(recurso: str) -> list[dict]:
 
 def baixar_fotos() -> None:
     """Foto oficial de cada vereador da legislatura atual (fotografia do SAPL)."""
-    pasta = RAIZ / "web" / "public" / "fotos"
+    pasta = Path(os.environ.get("RADAR_FOTOS", RAIZ / "web" / "public" / "fotos"))
     pasta.mkdir(parents=True, exist_ok=True)
     parl = json.loads((DESTINO / "parlamentares__parlamentar.json").read_text(encoding="utf-8"))
     mand = json.loads((DESTINO / "parlamentares__mandato.json").read_text(encoding="utf-8"))
