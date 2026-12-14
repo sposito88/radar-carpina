@@ -1,0 +1,34 @@
+{
+  "name": "radar-carpina-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.json && vite build",
+    "preview": "vite preview"
+  },
+  "browserslist": [
+    "chrome >= 123",
+    "firefox >= 120",
+    "safari >= 17.5"
+  ],
+  "dependencies": {
+    "@astryxdesign/core": "^0.7.24",
+    "@astryxdesign/theme-neutral": "^0.7.24",
+    "@fontsource/archivo": "^5.3.1",
+    "@fontsource/archivo-narrow": "^5.3.1",
+    "@fontsource/oswald": "^5.3.1",
+    "@lucasmarkes/hairline": "^0.5.1",
+    "@stylexjs/stylex": "^0.19.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.3"
+  },
+  "license": "AGPL-3.0-or-later"
+}

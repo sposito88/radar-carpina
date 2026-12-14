@@ -1,0 +1,165 @@
+{
+ "presenca": [
+  {
+   "id": 15,
+   "nome": "Cássia do Moinho",
+   "sessoes_com_registro": 74,
+   "presente_abertura": 43,
+   "presente_ordem_do_dia": 38
+  },
+  {
+   "id": 27,
+   "nome": "Chic do Camarão",
+   "sessoes_com_registro": 74,
+   "presente_abertura": 55,
+   "presente_ordem_do_dia": 53
+  },
+  {
+   "id": 14,
+   "nome": "Dedé Lanche",
+   "sessoes_com_registro": 0,
+   "presente_abertura": 0,
+   "presente_ordem_do_dia": 0
+  },
+  {
+   "id": 26,
+   "nome": "Dr. Fernando Augusto",
+   "sessoes_com_registro": 50,
+   "presente_abertura": 45,
+   "presente_ordem_do_dia": 46
+  },
+  {
+   "id": 29,
+   "nome": "Dr. Paulo Fernando",
+   "sessoes_com_registro": 74,
+   "presente_abertura": 58,
+   "presente_ordem_do_dia": 59
+  },
+  {
+   "id": 25,
+   "nome": "Dr. Wagner",
+   "sessoes_com_registro": 74,
+   "presente_abertura": 65,
+   "presente_ordem_do_dia": 62
+  },
+  {
+   "id": 16,
+   "nome": "Faraó",
+   "sessoes_com_registro": 49,
+   "presente_abertura": 46,
+   "presente_ordem_do_dia": 46
+  },
+  {
+   "id": 11,
+   "nome": "Gaspar da Ambulância",
+   "sessoes_com_registro": 74,
+   "presente_abertura": 65,
+   "presente_ordem_do_dia": 64
+  },
+  {
+   "id": 31,
+   "nome": "Geo de Dedé Lanche",
+   "sessoes_com_registro": 23,
+   "presente_abertura": 21,
+   "presente_ordem_do_dia": 21
+  },
+  {
+   "id": 12,
+   "nome": "G Motos",
+   "sessoes_com_registro": 74,
+   "presente_abertura": 50,
+   "presente_ordem_do_dia": 48
+  },
+  {
+   "id": 10,
+   "nome": "Guilherme de Lia",
+   "sessoes_com_registro": 74,
+   "presente_abertura": 63,
+   "presente_ordem_do_dia": 60
+  },
+  {
+   "id": 28,
+   "nome": "Heitor Lapa",
+   "sessoes_com_registro": 74,
+   "presente_abertura": 46,
+   "presente_ordem_do_dia": 46
+  },
+  {
+   "id": 9,
+   "nome": "Júnior de Salete",
+   "sessoes_com_registro": 74,
+   "presente_abertura": 71,
+   "presente_ordem_do_dia": 71
+  },
+  {
+   "id": 32,
+   "nome": "Karol Cândido",
+   "sessoes_com_registro": 24,
+   "presente_abertura": 22,
+   "presente_ordem_do_dia": 22
+  },
+  {
+   "id": 30,
+   "nome": "Neto de Kakai",
+   "sessoes_com_registro": 74,
+   "presente_abertura": 56,
+   "presente_ordem_do_dia": 55
+  },
+  {
+   "id": 4,
+   "nome": "Preto do IPSEP",
+   "sessoes_com_registro": 74,
+   "presente_abertura": 60,
+   "presente_ordem_do_dia": 60
+  },
+  {
+   "id": 3,
+   "nome": "Véi do Ônibus",
+   "sessoes_com_registro": 22,
+   "presente_abertura": 19,
+   "presente_ordem_do_dia": 18
+  },
+  {
+   "id": 2,
+   "nome": "Wedja de Bila",
+   "sessoes_com_registro": 74,
+   "presente_abertura": 65,
+   "presente_ordem_do_dia": 64
+  },
+  {
+   "id": 1,
+   "nome": "Xandinho",
+   "sessoes_com_registro": 52,
+   "presente_abertura": 36,
+   "presente_ordem_do_dia": 38
+  }
+ ],
+ "avisos": [
+  "Cássia do Moinho: votou (Sim/Não/Abstenção) mas não está na lista de presença da sessão 33 (2025-10-14)",
+  "Cássia do Moinho: votou (Sim/Não/Abstenção) mas não está na lista de presença da sessão 47 (2026-03-03)",
+  "Cássia do Moinho: votou (Sim/Não/Abstenção) mas não está na lista de presença da sessão 51 (2026-03-31)",
+  "Cássia do Moinho: votou (Sim/Não/Abstenção) mas não está na lista de presença da sessão 67 (2026-08-25)",
+  "Cássia do Moinho: votou (Sim/Não/Abstenção) mas não está na lista de presença da sessão 69 (2026-09-08)",
+  "Chic do Camarão: votou (Sim/Não/Abstenção) mas não está na lista de presença da sessão 23 (2025-08-19)",
+  "Chic do Camarão: votou (Sim/Não/Abstenção) mas não está na lista de presença da sessão 51 (2026-03-31)",
+  "Chic do Camarão: votou (Sim/Não/Abstenção) mas não está na lista de presença da sessão 68 (2026-09-01)",
+  "Dr. Fernando Augusto: votou (Sim/Não/Abstenção) mas não está na lista de presença da sessão 38 (2025-11-18)",
+  "Dr. Paulo Fernando: votou (Sim/Não/Abstenção) mas não está na lista de presença da sessão 28 (2025-09-09)",
+  "Dr. Paulo Fernando: votou (Sim/Não/Abstenção) mas não está na lista de presença da sessão 32 (2025-10-06)",
+  "Dr. Paulo Fernando: votou (Sim/Não/Abstenção) mas não está na lista de presença da sessão 40 (2025-12-02)",
+  "Dr. Paulo Fernando: votou (Sim/Não/Abstenção) mas não está na lista de presença da sessão 49 (2026-03-17)",
+  "Dr. Paulo Fernando: votou (Sim/Não/Abstenção) mas não está na lista de presença da sessão 61 (2026-06-09)",
+  "Dr. Paulo Fernando: votou (Sim/Não/Abstenção) mas não está na lista de presença da sessão 62 (2026-06-16)",
+  "Guilherme de Lia: votou (Sim/Não/Abstenção) mas não está na lista de presença da sessão 59 (2026-05-26)",
+  "Heitor Lapa: votou (Sim/Não/Abstenção) mas não está na lista de presença da sessão 54 (2026-04-22)",
+  "Heitor Lapa: votou (Sim/Não/Abstenção) mas não está na lista de presença da sessão 61 (2026-06-09)",
+  "Heitor Lapa: votou (Sim/Não/Abstenção) mas não está na lista de presença da sessão 69 (2026-09-08)",
+  "Júnior de Salete: votou (Sim/Não/Abstenção) mas não está na lista de presença da sessão 51 (2026-03-31)",
+  "Wedja de Bila: votou (Sim/Não/Abstenção) mas não está na lista de presença da sessão 49 (2026-03-17)",
+  "Wedja de Bila: votou (Sim/Não/Abstenção) mas não está na lista de presença da sessão 68 (2026-09-01)",
+  "Xandinho: votou (Sim/Não/Abstenção) mas não está na lista de presença da sessão 36 (2025-11-04)",
+  "Xandinho: votou (Sim/Não/Abstenção) mas não está na lista de presença da sessão 40 (2025-12-02)",
+  "Xandinho: votou (Sim/Não/Abstenção) mas não está na lista de presença da sessão 49 (2026-03-17)",
+  "Xandinho: votou (Sim/Não/Abstenção) mas não está na lista de presença da sessão 68 (2026-09-01)"
+ ]
+}

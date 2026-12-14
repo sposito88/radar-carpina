@@ -1,0 +1,5 @@
+node_modules/
+web/dist/
+dados/bruto/
+__pycache__/
+.hallmark/
